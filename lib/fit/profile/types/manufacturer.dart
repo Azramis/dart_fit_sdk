@@ -260,4 +260,6 @@ class Manufacturer {
   static const int hatchFactory = 357;
   static const int torqano = 358;
   static const int rockbros = 359;
+  static const int purpleDogCustom = 361;
+  static const int nua = 362;
 }

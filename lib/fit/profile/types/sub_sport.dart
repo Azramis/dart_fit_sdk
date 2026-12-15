@@ -185,4 +185,5 @@ class SubSport {
   static const int rally = 125;
   static const int poolTriathlon = 126;
   static const int eBikeEnduro = 127;
+  static const int station = 147;
 }

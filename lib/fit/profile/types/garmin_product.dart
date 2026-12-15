@@ -538,6 +538,9 @@ class GarminProduct {
   static const int trainingPeaksVirtualWindows = 30061;
   static const int trainingPeaksVirtualMacOs = 30062;
   static const int trainingPeaksVirtualAppleTv = 30063;
+  static const int hrm200SingleByteProductId = 23;
+  static const int hrm600SingleByteProductId = 24;
+  static const int hrm600 = 4607;
   static const int approachS7243mm = 4874;
   static const int approachS7247mm = 4875;
   static const int edge1060 = 4962;

@@ -2390,6 +2390,9 @@ const Map<ProfileType, List<EnumValueInfo>> profileEnumTypeValues = {
     EnumValueInfo('trainingPeaksVirtualWindows', 30061),
     EnumValueInfo('trainingPeaksVirtualMacOs', 30062),
     EnumValueInfo('trainingPeaksVirtualAppleTv', 30063),
+    EnumValueInfo('hrm200SingleByteProductId', 23),
+    EnumValueInfo('hrm600SingleByteProductId', 24),
+    EnumValueInfo('hrm600', 4607),
     EnumValueInfo('approachS7243mm', 4874),
     EnumValueInfo('approachS7247mm', 4875),
     EnumValueInfo('edge1060', 4962),
@@ -3155,6 +3158,8 @@ const Map<ProfileType, List<EnumValueInfo>> profileEnumTypeValues = {
     EnumValueInfo('hatchFactory', 357),
     EnumValueInfo('torqano', 358),
     EnumValueInfo('rockbros', 359),
+    EnumValueInfo('purpleDogCustom', 361),
+    EnumValueInfo('nua', 362),
   ],
   ProfileType.maxMetCategory: [
     EnumValueInfo('generic', 0),
@@ -4732,6 +4737,7 @@ const Map<ProfileType, List<EnumValueInfo>> profileEnumTypeValues = {
     EnumValueInfo('rally', 125),
     EnumValueInfo('poolTriathlon', 126),
     EnumValueInfo('eBikeEnduro', 127),
+    EnumValueInfo('station', 147),
   ],
   ProfileType.supportedExdScreenLayouts: [
     EnumValueInfo('fullScreen', 1),
