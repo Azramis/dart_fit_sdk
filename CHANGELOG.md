@@ -74,3 +74,11 @@
   * **Behaviour change:** `EnumValueInfo.name` and `EnumTypeInfo.nameOf()` return these names (e.g. `nameOf(51)` on `manufacturer` is now `4iiiis`, was `v4iiiis`). Code matching on the old names must drop the `v`. The Dart constants (e.g. `Manufacturer.v4iiiis`) are unchanged, and the Vermin climbing grades keep their `v`: Garmin names them `v0` to `v17`.
 * **More verbatim enum value names in `FitProfileCatalog`**: 18 values whose names the original port recased or stripped of underscores now have their profile names: the eight India zones `indiaZoneIA` to `indiaZoneIVB` (14–21) in `displayPosition`, `oHR` (255), `foretrex601_701` (2769), `fenix6SSport` (3287), `fenix6S` (3288), `instinctE40mm` (4583), `instinctE45mm` (4584), `approachS44` (4647) and `approachS50` (4656) in `garminProduct`, `rGTCycling` (315) in `manufacturer`, and `stretch90_90` (34) in `warmUpExerciseName`. Every value name in the catalog now matches Garmin's profile.
   * **Behaviour change:** `EnumValueInfo.name` and `EnumTypeInfo.nameOf()` return these names (e.g. `nameOf(255)` on `garminProduct` is now `oHR`, was `ohr`). Code matching on the old names must use the profile's case and underscores. The Dart constants (e.g. `GarminProduct.ohr`) are unchanged.
+
+## 0.7.0
+
+* **FIT profile 21.223.0** (from 21.217.0, additive):
+  * Three TSB (top-side buoy) messages: `TsbSonarMessageEventMesg` (`MesgNum.tsbSonarMessageEvent` = 364), `TsbSettingsMesg` (365) and `TsbDiverConfigMesg` (366), with their `File` types `tsbSonarEvents` (66) and `tsbDiverConfig` (67).
+  * 4 types for them: `SonarPacketId`, `SonarHeading`, `SonarMessageType` and `SonarMessageSource`.
+  * The sub-sport `station` (147), 8 manufacturers (356–364) and 11 Garmin products, such as `edge1060`, `marq3`, `descentX10` and `enduro4`.
+* **`FitListener` keeps every message type**: the profile updater added messages to the profile, but not to the hand-written `FitListener` and `FitMessages`, so a listener silently dropped them. `Battery` (21.217.0) and `NapEvent` (21.208.0) were already lost that way. The updater now adds, for every message they lack, a typed list to `FitMessages` and the listener case that fills it: `batteryMesgs`, `napEventMesgs`, and the lists of the three TSB messages.
