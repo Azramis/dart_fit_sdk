@@ -447,6 +447,23 @@ class FitListener {
           SkinTempOvernightMesg.fromMesg(mesg),
         );
         break;
+      case MesgNum.battery:
+        fitMessages.batteryMesgs.add(BatteryMesg.fromMesg(mesg));
+        break;
+      case MesgNum.tsbSonarMessageEvent:
+        fitMessages.tsbSonarMessageEventMesgs.add(
+          TsbSonarMessageEventMesg.fromMesg(mesg),
+        );
+        break;
+      case MesgNum.tsbSettings:
+        fitMessages.tsbSettingsMesgs.add(TsbSettingsMesg.fromMesg(mesg));
+        break;
+      case MesgNum.tsbDiverConfig:
+        fitMessages.tsbDiverConfigMesgs.add(TsbDiverConfigMesg.fromMesg(mesg));
+        break;
+      case MesgNum.napEvent:
+        fitMessages.napEventMesgs.add(NapEventMesg.fromMesg(mesg));
+        break;
       case MesgNum.pad:
         fitMessages.padMesgs.add(PadMesg.fromMesg(mesg));
         break;

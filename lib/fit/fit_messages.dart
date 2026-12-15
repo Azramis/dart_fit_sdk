@@ -127,6 +127,11 @@ class FitMessages {
   final List<SleepDisruptionOvernightSeverityMesg>
   sleepDisruptionOvernightSeverityMesgs = [];
   final List<SkinTempOvernightMesg> skinTempOvernightMesgs = [];
+  final List<BatteryMesg> batteryMesgs = [];
+  final List<TsbSonarMessageEventMesg> tsbSonarMessageEventMesgs = [];
+  final List<TsbSettingsMesg> tsbSettingsMesgs = [];
+  final List<TsbDiverConfigMesg> tsbDiverConfigMesgs = [];
+  final List<NapEventMesg> napEventMesgs = [];
   final List<PadMesg> padMesgs = [];
 
   FitMessages();

@@ -231,6 +231,7 @@ Future<void> main(List<String> args) async {
   // profile.dart first: the mesg classes number subfields after its creators.
   _additiveProfileDart(messages);
   _additiveMesgClasses(messages);
+  _additiveListener(messages);
   _generateMesgType(messages);
   _generateEnumType();
   // Both registries depend on Profile.xlsx: without it, keep them as they are.
@@ -1073,6 +1074,60 @@ void _additiveMesgClasses(Map<String, dynamic> messages) {
     content = wrapped.content;
     if (wrapped.added > 0) _added.add('  ~ $cls (+${wrapped.added} subfields)');
     if (content != original) _write(existing, content);
+  }
+}
+
+/// Registers every profile message in the hand-written `FitListener` and
+/// `FitMessages` (lib/fit/): a typed list per message, and the listener case
+/// that fills it. Without them, a listener silently drops the messages the
+/// updater adds. Only the missing ones are added, before the `pad` entries,
+/// which Garmin's SDKs keep last. Both files are in the formatter's tall style,
+/// which the package's language version (3.0) would undo on existing lines, so
+/// the new lines are wrapped in that style here and the files left unformatted.
+void _additiveListener(Map<String, dynamic> messages) {
+  final listener = File('lib/fit/fit_listener.dart');
+  final collections = File('lib/fit/fit_messages.dart');
+  final cases = listener.readAsStringSync();
+  final lists = collections.readAsStringSync();
+  final newCases = StringBuffer();
+  final newLists = StringBuffer();
+  var added = 0;
+  for (final num in messages.keys.map(int.parse).toList()..sort()) {
+    final name = (messages['$num'] as Map)['name'] as String;
+    final cls = '${_pascal(name)}Mesg';
+    if (!cases.contains('case MesgNum.${_ident(name)}:')) {
+      final add = '        fitMessages.${name}Mesgs.add($cls.fromMesg(mesg));';
+      newCases
+        ..writeln('      case MesgNum.${_ident(name)}:')
+        ..writeln(add.length <= 80
+            ? add
+            : '        fitMessages.${name}Mesgs.add(\n'
+                '          $cls.fromMesg(mesg),\n'
+                '        );')
+        ..writeln('        break;');
+      added++;
+    }
+    if (!lists.contains('List<$cls>')) {
+      final list = '  final List<$cls> ${name}Mesgs = [];';
+      newLists.writeln(
+          list.length <= 80 ? list : '  final List<$cls>\n  ${name}Mesgs = [];');
+    }
+  }
+  String before(File f, String content, String anchor, StringBuffer text) {
+    final i = content.indexOf(anchor);
+    if (i < 0) throw StateError('${f.path}: no "${anchor.trim()}" to insert before');
+    return content.substring(0, i) + text.toString() + content.substring(i);
+  }
+
+  if (newCases.isNotEmpty) {
+    _write(listener, before(listener, cases, '      case MesgNum.pad:', newCases),
+        format: false);
+    _added.add('  ~ FitListener (+$added messages)');
+  }
+  if (newLists.isNotEmpty) {
+    _write(collections,
+        before(collections, lists, '  final List<PadMesg> ', newLists),
+        format: false);
   }
 }
 

@@ -262,4 +262,6 @@ class Manufacturer {
   static const int rockbros = 359;
   static const int purpleDogCustom = 361;
   static const int nua = 362;
+  static const int trainerKit = 363;
+  static const int yakuru = 364;
 }

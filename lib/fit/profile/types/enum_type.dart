@@ -3160,6 +3160,8 @@ const Map<ProfileType, List<EnumValueInfo>> profileEnumTypeValues = {
     EnumValueInfo('rockbros', 359),
     EnumValueInfo('purpleDogCustom', 361),
     EnumValueInfo('nua', 362),
+    EnumValueInfo('trainerKit', 363),
+    EnumValueInfo('yakuru', 364),
   ],
   ProfileType.maxMetCategory: [
     EnumValueInfo('generic', 0),
