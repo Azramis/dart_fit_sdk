@@ -51,4 +51,12 @@ class HipRaiseExerciseName {
   static const int legCircles = 47;
   static const int legLift = 48;
   static const int legLiftInExternalRotation = 49;
+  static const int heelsElevatedHipThrust = 51;
+  static const int singleLegHeelsElevatedHipThrust = 52;
+  static const int gluteKickback = 53;
+  static const int cableKickback = 54;
+  static const int cableKickback45Degree = 55;
+  static const int gluteBridge = 56;
+  static const int weightedGluteBridge = 57;
+  static const int singleLegGluteBridge = 58;
 }

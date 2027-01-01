@@ -28,4 +28,8 @@ class OlympicLiftExerciseName {
   static const int medicineBallClean = 26;
   static const int cleanAndPress = 27;
   static const int snatch = 28;
+  static const int barbellPowerCleanBlock = 29;
+  static const int barbellPowerSnatchBlock = 30;
+  static const int barbellHighPullBlock = 31;
+  static const int trapBarHighPull = 32;
 }

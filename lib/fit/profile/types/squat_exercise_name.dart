@@ -101,4 +101,20 @@ class SquatExerciseName {
   static const int airSquat = 100;
   static const int dumbbellThrusters = 101;
   static const int overheadBarbellSquat = 102;
+  static const int barbellHalfSquat = 103;
+  static const int beltSquat = 104;
+  static const int safetyBarSquat = 105;
+  static const int ruckBackSquat = 106;
+  static const int ruckOverheadSquat = 107;
+  static const int ruckFrontSquat = 108;
+  static const int kettlebellGobletSquat = 109;
+  static const int splitSquat = 110;
+  static const int kettlebellSumoSquat = 111;
+  static const int singleLegSkaterSquat = 112;
+  static const int dumbbellBoxSquat = 113;
+  static const int singleLegBoxSquat = 114;
+  static const int cossackSquat = 115;
+  static const int pinSquat = 116;
+  static const int legExtensionMachine = 117;
+  static const int quadExtensionMachine = 118;
 }

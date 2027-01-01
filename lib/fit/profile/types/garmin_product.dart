@@ -549,4 +549,8 @@ class GarminProduct {
   static const int marq3 = 5000;
   static const int descentX10 = 5026;
   static const int enduro4 = 5169;
+  static const int descentX50i = 4518;
+  static const int variaRearvue820 = 4684;
+  static const int descentX30 = 4802;
+  static const int descentX30i = 5226;
 }

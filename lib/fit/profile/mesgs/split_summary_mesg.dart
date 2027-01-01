@@ -121,6 +121,9 @@ class SplitSummaryMesg extends Mesg {
   static const int fieldMinHeartRate = 87;
   static const int fieldAvgStanceTimePercent = 91;
   static const int fieldMaxTotalTimerTime = 101;
+  static const int fieldEnhancedMinTemperature = 105;
+  static const int fieldEnhancedMaxTemperature = 106;
+  static const int fieldEnhancedAvgTemperature = 107;
   static const int fieldInvalid = Fit.fieldNumInvalid;
 
   SplitSummaryMesg() : super.from(Profile.getMesg(MesgNum.splitSummary));
@@ -995,6 +998,33 @@ class SplitSummaryMesg extends Mesg {
   double? getMaxTotalTimerTime() {
     final val = getFieldValue(
       101,
+      index: 0,
+      subfieldInfo: Fit.subfieldIndexMainField,
+    );
+    return (val as num?)?.toDouble();
+  }
+
+  double? getEnhancedMinTemperature() {
+    final val = getFieldValue(
+      105,
+      index: 0,
+      subfieldInfo: Fit.subfieldIndexMainField,
+    );
+    return (val as num?)?.toDouble();
+  }
+
+  double? getEnhancedMaxTemperature() {
+    final val = getFieldValue(
+      106,
+      index: 0,
+      subfieldInfo: Fit.subfieldIndexMainField,
+    );
+    return (val as num?)?.toDouble();
+  }
+
+  double? getEnhancedAvgTemperature() {
+    final val = getFieldValue(
+      107,
       index: 0,
       subfieldInfo: Fit.subfieldIndexMainField,
     );

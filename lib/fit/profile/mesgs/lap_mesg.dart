@@ -165,6 +165,9 @@ class LapMesg extends Mesg {
   static const int fieldRearGearShiftCount = 97;
   static const int fieldMetabolicCalories = 155;
   static const int fieldAvgGradeAdjustedSpeed = 161;
+  static const int fieldEnhancedMinTemperature = 127;
+  static const int fieldEnhancedMaxTemperature = 128;
+  static const int fieldEnhancedAvgTemperature = 129;
   static const int fieldInvalid = Fit.fieldNumInvalid;
 
   LapMesg() : super.from(Profile.getMesg(MesgNum.lap));
@@ -1477,6 +1480,33 @@ class LapMesg extends Mesg {
   double? getAvgGradeAdjustedSpeed() {
     final val = getFieldValue(
       161,
+      index: 0,
+      subfieldInfo: Fit.subfieldIndexMainField,
+    );
+    return (val as num?)?.toDouble();
+  }
+
+  double? getEnhancedMinTemperature() {
+    final val = getFieldValue(
+      127,
+      index: 0,
+      subfieldInfo: Fit.subfieldIndexMainField,
+    );
+    return (val as num?)?.toDouble();
+  }
+
+  double? getEnhancedMaxTemperature() {
+    final val = getFieldValue(
+      128,
+      index: 0,
+      subfieldInfo: Fit.subfieldIndexMainField,
+    );
+    return (val as num?)?.toDouble();
+  }
+
+  double? getEnhancedAvgTemperature() {
+    final val = getFieldValue(
+      129,
       index: 0,
       subfieldInfo: Fit.subfieldIndexMainField,
     );

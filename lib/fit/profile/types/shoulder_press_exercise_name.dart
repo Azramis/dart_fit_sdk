@@ -30,4 +30,9 @@ class ShoulderPressExerciseName {
   static const int dumbbellCurlToOverheadPressWheelchair = 29;
   static const int arnoldPressWheelchair = 30;
   static const int overheadDumbbellPressWheelchair = 31;
+  static const int kneelingLandminePress = 32;
+  static const int standingLandminePress = 33;
+  static const int ruckPress = 34;
+  static const int kettlebellOverheadPress = 35;
+  static const int shoulderPressMachine = 36;
 }

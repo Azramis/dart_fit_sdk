@@ -96,4 +96,7 @@ class CoreExerciseName {
   static const int sideBendMidWheelchair = 94;
   static const int sideBendHighWheelchair = 95;
   static const int seatedSideBend = 96;
+  static const int kettlebellRussianTwist = 97;
+  static const int dumbbellRussianTwist = 98;
+  static const int pallofPress = 99;
 }

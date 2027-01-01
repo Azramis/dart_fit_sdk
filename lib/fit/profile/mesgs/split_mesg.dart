@@ -157,6 +157,9 @@ class SplitMesg extends Mesg {
   static const int fieldTotalAnaerobicTrainingEffect = 168;
   static const int fieldFrontGearShiftCount = 169;
   static const int fieldRearGearShiftCount = 170;
+  static const int fieldEnhancedMinTemperature = 171;
+  static const int fieldEnhancedMaxTemperature = 172;
+  static const int fieldEnhancedAvgTemperature = 173;
   static const int fieldInvalid = Fit.fieldNumInvalid;
 
   SplitMesg() : super.from(Profile.getMesg(MesgNum.split));
@@ -1315,5 +1318,32 @@ class SplitMesg extends Mesg {
       subfieldInfo: Fit.subfieldIndexMainField,
     );
     return val as int?;
+  }
+
+  double? getEnhancedMinTemperature() {
+    final val = getFieldValue(
+      171,
+      index: 0,
+      subfieldInfo: Fit.subfieldIndexMainField,
+    );
+    return (val as num?)?.toDouble();
+  }
+
+  double? getEnhancedMaxTemperature() {
+    final val = getFieldValue(
+      172,
+      index: 0,
+      subfieldInfo: Fit.subfieldIndexMainField,
+    );
+    return (val as num?)?.toDouble();
+  }
+
+  double? getEnhancedAvgTemperature() {
+    final val = getFieldValue(
+      173,
+      index: 0,
+      subfieldInfo: Fit.subfieldIndexMainField,
+    );
+    return (val as num?)?.toDouble();
   }
 }

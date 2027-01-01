@@ -196,6 +196,9 @@ class SessionMesg extends Mesg {
   static const int fieldFrontGearShiftCount = 107;
   static const int fieldRearGearShiftCount = 108;
   static const int fieldAvgGradeAdjustedSpeed = 211;
+  static const int fieldEnhancedMinTemperature = 159;
+  static const int fieldEnhancedMaxTemperature = 160;
+  static const int fieldEnhancedAvgTemperature = 161;
   static const int fieldInvalid = Fit.fieldNumInvalid;
 
   SessionMesg() : super.from(Profile.getMesg(MesgNum.session));
@@ -1787,6 +1790,33 @@ class SessionMesg extends Mesg {
   double? getAvgGradeAdjustedSpeed() {
     final val = getFieldValue(
       211,
+      index: 0,
+      subfieldInfo: Fit.subfieldIndexMainField,
+    );
+    return (val as num?)?.toDouble();
+  }
+
+  double? getEnhancedMinTemperature() {
+    final val = getFieldValue(
+      159,
+      index: 0,
+      subfieldInfo: Fit.subfieldIndexMainField,
+    );
+    return (val as num?)?.toDouble();
+  }
+
+  double? getEnhancedMaxTemperature() {
+    final val = getFieldValue(
+      160,
+      index: 0,
+      subfieldInfo: Fit.subfieldIndexMainField,
+    );
+    return (val as num?)?.toDouble();
+  }
+
+  double? getEnhancedAvgTemperature() {
+    final val = getFieldValue(
+      161,
       index: 0,
       subfieldInfo: Fit.subfieldIndexMainField,
     );

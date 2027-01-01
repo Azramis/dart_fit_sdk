@@ -53,4 +53,5 @@ class ExerciseCategory {
   static const int runIndoor = 52;
   static const int bikeOutdoor = 53;
   static const int unknown = 65534;
+  static const int custom = 65533;
 }

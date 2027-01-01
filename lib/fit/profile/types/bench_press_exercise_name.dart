@@ -26,4 +26,7 @@ class BenchPressExerciseName {
   static const int tripleStopBarbellBenchPress = 24;
   static const int wideGripBarbellBenchPress = 25;
   static const int alternatingDumbbellChestPress = 26;
+  static const int declineBarbellBenchPress = 27;
+  static const int chestPressMachine = 28;
+  static const int benchPinPress = 29;
 }

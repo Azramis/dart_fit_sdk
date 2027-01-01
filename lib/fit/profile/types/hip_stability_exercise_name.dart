@@ -34,4 +34,7 @@ class HipStabilityExerciseName {
   static const int supineHipInternalRotation = 32;
   static const int weightedSupineHipInternalRotation = 33;
   static const int lyingAbductionStretch = 34;
+  static const int hipAbductionMachine = 35;
+  static const int hipAdductionMachine = 36;
+  static const int lateralCableKickback = 37;
 }

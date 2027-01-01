@@ -19,4 +19,7 @@ class SandbagExerciseName {
   static const int sideLunge = 17;
   static const int sprint = 18;
   static const int zercherSquat = 19;
+  static const int stressCarry = 20;
+  static const int overBar = 21;
+  static const int weave = 22;
 }

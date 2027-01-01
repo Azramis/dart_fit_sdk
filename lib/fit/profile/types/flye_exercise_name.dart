@@ -12,4 +12,8 @@ class FlyeExerciseName {
   static const int faceDownInclineReverseFlye = 10;
   static const int inclineReverseFlye = 11;
   static const int rearDeltFlyWheelchair = 12;
+  static const int chestFlyeMachine = 13;
+  static const int rearDeltFlyeMachine = 14;
+  static const int reverseFlye = 15;
+  static const int cableFlye = 16;
 }

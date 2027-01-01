@@ -85,4 +85,7 @@ class CrunchExerciseName {
   static const int crunch = 83;
   static const int straightLegCrunchWithBall = 84;
   static const int legClimbCrunch = 86;
+  static const int russianTwist = 85;
+  static const int ruckFlutterKicks = 87;
+  static const int obliqueCrunch = 88;
 }

@@ -92,4 +92,8 @@ class WarmUpExerciseName {
   static const int marchingInPlace = 88;
   static const int tricepsStretchWheelchair = 89;
   static const int upperBackStretchWheelchair = 90;
+  static const int hamstringScoops = 91;
+  static const int heelWalk = 92;
+  static const int standingHipHurdles = 93;
+  static const int toeWalk = 94;
 }

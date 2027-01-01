@@ -4921,6 +4921,18 @@ class Profile {
       Field("AvgGradeAdjustedSpeed", 211, 134, 1000.0, 0.0, "m/s", false,
           ProfileType.uint32),
     );
+    newMesg.setField(
+      Field("EnhancedMinTemperature", 159, 133, 1000.0, 0.0, "C", false,
+          ProfileType.sint32),
+    );
+    newMesg.setField(
+      Field("EnhancedMaxTemperature", 160, 133, 1000.0, 0.0, "C", false,
+          ProfileType.sint32),
+    );
+    newMesg.setField(
+      Field("EnhancedAvgTemperature", 161, 133, 1000.0, 0.0, "C", false,
+          ProfileType.sint32),
+    );
     return newMesg;
   }
 
@@ -6325,6 +6337,18 @@ class Profile {
       Field("AvgGradeAdjustedSpeed", 161, 134, 1000.0, 0.0, "m/s", false,
           ProfileType.uint32),
     );
+    newMesg.setField(
+      Field("EnhancedMinTemperature", 127, 133, 1000.0, 0.0, "C", false,
+          ProfileType.sint32),
+    );
+    newMesg.setField(
+      Field("EnhancedMaxTemperature", 128, 133, 1000.0, 0.0, "C", false,
+          ProfileType.sint32),
+    );
+    newMesg.setField(
+      Field("EnhancedAvgTemperature", 129, 133, 1000.0, 0.0, "C", false,
+          ProfileType.sint32),
+    );
     return newMesg;
   }
 
@@ -7373,6 +7397,10 @@ class Profile {
     );
     fieldIndex++;
 
+    newMesg.setField(
+      Field("EnhancedTemperature", 102, 133, 1000.0, 0.0, "C", false,
+          ProfileType.sint32),
+    );
     return newMesg;
   }
 
@@ -9992,6 +10020,18 @@ class Profile {
       Field("RearGearShiftCount", 170, 132, 1.0, 0.0, "", false,
           ProfileType.uint16),
     );
+    newMesg.setField(
+      Field("EnhancedMinTemperature", 171, 133, 1000.0, 0.0, "C", false,
+          ProfileType.sint32),
+    );
+    newMesg.setField(
+      Field("EnhancedMaxTemperature", 172, 133, 1000.0, 0.0, "C", false,
+          ProfileType.sint32),
+    );
+    newMesg.setField(
+      Field("EnhancedAvgTemperature", 173, 133, 1000.0, 0.0, "C", false,
+          ProfileType.sint32),
+    );
     return newMesg;
   }
 
@@ -10540,6 +10580,18 @@ class Profile {
     newMesg.setField(
       Field("MaxTotalTimerTime", 101, 134, 1000.0, 0.0, "s", false,
           ProfileType.uint32),
+    );
+    newMesg.setField(
+      Field("EnhancedMinTemperature", 105, 133, 1000.0, 0.0, "C", false,
+          ProfileType.sint32),
+    );
+    newMesg.setField(
+      Field("EnhancedMaxTemperature", 106, 133, 1000.0, 0.0, "C", false,
+          ProfileType.sint32),
+    );
+    newMesg.setField(
+      Field("EnhancedAvgTemperature", 107, 133, 1000.0, 0.0, "C", false,
+          ProfileType.sint32),
     );
     return newMesg;
   }

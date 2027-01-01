@@ -52,4 +52,6 @@ class RowExerciseName {
   static const int weightedInvertedRow = 50;
   static const int weightedTrxInvertedRow = 51;
   static const int dumbbellRowWheelchair = 52;
+  static const int barbellBenchPull = 53;
+  static const int ruckBentoverRow = 54;
 }

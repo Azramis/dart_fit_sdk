@@ -42,4 +42,5 @@ class CardioExerciseName {
   static const int poleDdFfUuWheelchair = 40;
   static const int butterflyArmsWheelchair = 41;
   static const int punch = 42;
+  static const int crossCountrySkiMachine = 43;
 }

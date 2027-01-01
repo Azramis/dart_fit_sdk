@@ -90,6 +90,7 @@ class RecordMesg extends Mesg {
   static const int fieldPo2 = 129;
   static const int fieldPerformanceCondition = 103;
   static const int fieldCoreTemperature = 139;
+  static const int fieldEnhancedTemperature = 102;
   static const int fieldInvalid = Fit.fieldNumInvalid;
 
   RecordMesg() : super.from(Profile.getMesg(MesgNum.record));
@@ -849,6 +850,15 @@ class RecordMesg extends Mesg {
   double? getCoreTemperature() {
     final val = getFieldValue(
       139,
+      index: 0,
+      subfieldInfo: Fit.subfieldIndexMainField,
+    );
+    return (val as num?)?.toDouble();
+  }
+
+  double? getEnhancedTemperature() {
+    final val = getFieldValue(
+      102,
       index: 0,
       subfieldInfo: Fit.subfieldIndexMainField,
     );
