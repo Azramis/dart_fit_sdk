@@ -40,4 +40,5 @@ class HyperextensionExerciseName {
   static const int cobra = 38;
   /// Deprecated do not use
   static const int supineFloorBarre = 39;
+  static const int supermanHold = 40;
 }

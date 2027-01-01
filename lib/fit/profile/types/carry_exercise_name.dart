@@ -8,4 +8,5 @@ class CarryExerciseName {
   static const int farmersCarryWalkLunge = 6;
   static const int farmersCarry = 7;
   static const int farmersCarryOnToes = 8;
+  static const int kettlebellOverheadCarry = 9;
 }

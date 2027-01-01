@@ -24,4 +24,5 @@ class ShrugExerciseName {
   static const int shrugArmMidWheelchair = 22;
   static const int shrugArmUpWheelchair = 23;
   static const int uprightRow = 24;
+  static const int trapBarPowerShrug = 25;
 }

@@ -135,4 +135,6 @@ class PlankExerciseName {
   static const int plankWithLegLift = 133;
   static const int reversePlankWithLegPull = 134;
   static const int ringPlankSprawls = 135;
+  static const int dumbbellPlankPullThrough = 136;
+  static const int copenhagenPlank = 137;
 }

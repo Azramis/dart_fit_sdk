@@ -37,4 +37,9 @@ class PlyoExerciseName {
   static const int boxJumpOversOverTheBox = 35;
   static const int starJumpSquats = 36;
   static const int jumpSquat = 37;
+  static const int jumpTrapBar = 38;
+  static const int barbellSplitJump = 39;
+  static const int dumbbellJumpLunge = 40;
+  static const int broadJump = 41;
+  static const int dropJump = 42;
 }

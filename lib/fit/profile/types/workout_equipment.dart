@@ -5,4 +5,5 @@ class WorkoutEquipment {
   static const int swimPaddles = 3;
   static const int swimPullBuoy = 4;
   static const int swimSnorkel = 5;
+  static const int liftingBlocks = 57;
 }

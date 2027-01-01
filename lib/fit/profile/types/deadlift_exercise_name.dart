@@ -23,4 +23,12 @@ class DeadliftExerciseName {
   static const int romanianDeadlift = 23;
   static const int singleLegRomanianDeadliftCircuit = 24;
   static const int straightLegDeadlift = 25;
+  static const int ruckDeadlift = 26;
+  static const int barbellDeficitDeadlift = 27;
+  static const int dumbbellSingleLegDeadlift = 28;
+  static const int kettlebellSingleLegDeadlift = 29;
+  static const int barbellCleanDeadlift = 30;
+  static const int dumbbellSumoDeadlift = 31;
+  static const int dumbbellRomanianDeadlift = 32;
+  static const int blockBarbellDeadlift = 33;
 }

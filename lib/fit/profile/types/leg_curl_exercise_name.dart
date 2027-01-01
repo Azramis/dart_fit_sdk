@@ -13,4 +13,5 @@ class LegCurlExerciseName {
   static const int zercherGoodMorning = 11;
   static const int bandGoodMorning = 12;
   static const int barGoodMorning = 13;
+  static const int swissBallLegCurl = 14;
 }

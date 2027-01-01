@@ -45,4 +45,6 @@ class PullUpExerciseName {
   static const int neutralGripPullUp = 43;
   static const int weightedNeutralGripChinUp = 44;
   static const int weightedNeutralGripPullUp = 45;
+  static const int deadHang = 46;
+  static const int weightedDeadHang = 47;
 }

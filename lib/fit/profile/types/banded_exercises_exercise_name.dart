@@ -59,4 +59,5 @@ class BandedExercisesExerciseName {
   static const int pullApartWheelchair = 59;
   static const int sideCurlWheelchair = 60;
   static const int overheadPressWheelchair = 61;
+  static const int hipThrust = 62;
 }

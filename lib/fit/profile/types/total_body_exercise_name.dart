@@ -19,4 +19,5 @@ class TotalBodyExerciseName {
   static const int totalBodyBurpeeOverBar = 18;
   static const int burpeeBoxJumpOver = 19;
   static const int burpeeWheelchair = 20;
+  static const int burpeeBroadJump = 21;
 }

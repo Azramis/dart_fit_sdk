@@ -90,4 +90,11 @@ class LungeExerciseName {
   static const int weightedShiftingSideLunge = 88;
   static const int weightedSideLungeAndPress = 89;
   static const int weightedSideLungeJumpOff = 90;
+  static const int ruckOverheadLunge = 91;
+  static const int ruckBackLunge = 92;
+  static const int alternatingKettlebellLunge = 93;
+  static const int bulgarianSplitSquat = 94;
+  static const int reverseLunge = 95;
+  static const int dumbbellLateralLunge = 96;
+  static const int lateralLunge = 97;
 }

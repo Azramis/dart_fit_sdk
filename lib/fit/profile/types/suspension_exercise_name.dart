@@ -34,4 +34,5 @@ class SuspensionExerciseName {
   static const int squatJump = 32;
   static const int tricepPress = 33;
   static const int yFly = 34;
+  static const int pistolSquat = 35;
 }
